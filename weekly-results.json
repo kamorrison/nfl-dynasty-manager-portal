@@ -1,7 +1,7 @@
 {
   "meta": {
     "cycle": "results",
-    "generated_at": "2026-11-22T00:30:03+00:00",
+    "generated_at": "2026-11-24T01:15:11+00:00",
     "league_key": "dynasty",
     "league_name": "NFL Dynasty",
     "mode": "regular",
@@ -83,8 +83,8 @@
         "13349",
         "13402",
         "13414",
-        "13425",
         "1945",
+        "3257",
         "3286",
         "4881",
         "4983",
@@ -260,7 +260,6 @@
       "players": [
         "10213",
         "11563",
-        "11603",
         "11632",
         "11637",
         "12474",
@@ -276,7 +275,8 @@
         "8122",
         "8210",
         "9502",
-        "GB"
+        "GB",
+        "NYJ"
       ],
       "points_against": 1104.08,
       "points_for": 892.24,
@@ -385,6 +385,7 @@
         "12508",
         "12509",
         "12522",
+        "12531",
         "12534",
         "12718",
         "13279",
@@ -395,7 +396,7 @@
         "6650",
         "8131",
         "BUF",
-        "DET"
+        "CLE"
       ],
       "points_against": 962.36,
       "points_for": 1007.06,
@@ -504,6 +505,7 @@
         "12519",
         "13301",
         "13330",
+        "4037",
         "4137",
         "4217",
         "4663",
@@ -569,9 +571,8 @@
         "13276",
         "13298",
         "13311",
+        "13419",
         "2133",
-        "4892",
-        "5012",
         "5846",
         "5850",
         "6083",
@@ -623,7 +624,6 @@
       "players": [
         "11566",
         "11655",
-        "12469",
         "12490",
         "12506",
         "13287",
@@ -631,14 +631,15 @@
         "13413",
         "2216",
         "2505",
-        "5906",
         "6801",
         "7547",
         "8132",
+        "8259",
         "9221",
         "96",
         "9997",
-        "CHI"
+        "CHI",
+        "NYG"
       ],
       "points_against": 1045.28,
       "points_for": 1206.12,
@@ -754,12 +755,12 @@
         "6794",
         "6804",
         "6806",
-        "8119",
         "8172",
         "8205",
         "9480",
         "9509",
         "9758",
+        "LAC",
         "SF"
       ],
       "points_against": 980.94,
@@ -813,7 +814,6 @@
         "13345",
         "13353",
         "2020",
-        "3155",
         "7525",
         "7553",
         "8135",
@@ -1240,7 +1240,7 @@
     {
       "components": {
         "all_play": 0.76,
-        "depth": 54.16,
+        "depth": 57.879999999999995,
         "health": 100.0,
         "recent_scoring": 131.32,
         "record": 0.7,
@@ -1256,7 +1256,7 @@
         "strong health",
         "strong recent scoring"
       ],
-      "score": 84.23,
+      "score": 84.57,
       "team": "Las Vegas \u201cPray\u201dders",
       "team_id": "11",
       "weights_used": {
@@ -1272,7 +1272,7 @@
     {
       "components": {
         "all_play": 0.6666666666666666,
-        "depth": 45.199999999999996,
+        "depth": 44.989999999999995,
         "health": 100.0,
         "recent_scoring": 124.365,
         "record": 0.6,
@@ -1288,7 +1288,7 @@
         "strong health",
         "strong starter projection"
       ],
-      "score": 75.24,
+      "score": 75.22,
       "team": "Jerry\u2019s World",
       "team_id": "13",
       "weights_used": {
@@ -1369,7 +1369,7 @@
       "components": {
         "all_play": 0.44,
         "depth": 31.840000000000003,
-        "health": 100.0,
+        "health": 88.88888888888889,
         "recent_scoring": 98.55,
         "record": 0.6,
         "season_scoring": 94.696,
@@ -1381,11 +1381,11 @@
       "previous_rank": 9,
       "rank": 6,
       "reasons": [
-        "strong health",
         "strong starter projection",
+        "strong record",
         "season scoring remains a drag"
       ],
-      "score": 48.06,
+      "score": 45.84,
       "team": "Killanomics Empire",
       "team_id": "16",
       "weights_used": {
@@ -1434,12 +1434,12 @@
     {
       "components": {
         "all_play": 0.5166666666666667,
-        "depth": 26.28,
+        "depth": 37.019999999999996,
         "health": 100.0,
         "recent_scoring": 95.14,
         "record": 0.5,
         "season_scoring": 100.70599999999999,
-        "starter_projection": 68.63
+        "starter_projection": 62.88
       },
       "data_status": "DERIVED",
       "manager": "GRsUnit",
@@ -1448,10 +1448,10 @@
       "rank": 8,
       "reasons": [
         "strong health",
-        "strong starter projection",
-        "depth remains a drag"
+        "strong depth",
+        "recent scoring remains a drag"
       ],
-      "score": 43.34,
+      "score": 43.3,
       "team": "GRsUnit",
       "team_id": "7",
       "weights_used": {
@@ -1484,7 +1484,7 @@
         "strong record",
         "recent scoring remains a drag"
       ],
-      "score": 40.58,
+      "score": 40.93,
       "team": "OneMike",
       "team_id": "4",
       "weights_used": {
@@ -1509,8 +1509,8 @@
       },
       "data_status": "DERIVED",
       "manager": "Momoney1288",
-      "movement": 0,
-      "previous_rank": 10,
+      "movement": 2,
+      "previous_rank": 12,
       "rank": 10,
       "reasons": [
         "strong health",
@@ -1550,7 +1550,7 @@
         "strong record",
         "health remains a drag"
       ],
-      "score": 30.08,
+      "score": 30.64,
       "team": "alesclub",
       "team_id": "3",
       "weights_used": {
@@ -1565,41 +1565,8 @@
     },
     {
       "components": {
-        "all_play": 0.38666666666666666,
-        "depth": 27.04,
-        "health": 87.5,
-        "recent_scoring": 91.39999999999999,
-        "record": 0.3,
-        "season_scoring": 89.562,
-        "starter_projection": 77.33000000000001
-      },
-      "data_status": "DERIVED",
-      "manager": "Bsoares401",
-      "movement": 0,
-      "previous_rank": 12,
-      "rank": 12,
-      "reasons": [
-        "strong starter projection",
-        "strong health",
-        "record remains a drag"
-      ],
-      "score": 27.49,
-      "team": "Bsoares401",
-      "team_id": "10",
-      "weights_used": {
-        "all_play": 0.15,
-        "depth": 0.05,
-        "health": 0.05,
-        "recent_scoring": 0.2,
-        "record": 0.2,
-        "season_scoring": 0.2,
-        "starter_projection": 0.15
-      }
-    },
-    {
-      "components": {
         "all_play": 0.4,
-        "depth": 25.29,
+        "depth": 19.9,
         "health": 100.0,
         "recent_scoring": 97.69,
         "record": 0.4,
@@ -1609,14 +1576,14 @@
       "data_status": "DERIVED",
       "manager": "lanbel",
       "movement": -2,
-      "previous_rank": 11,
-      "rank": 13,
+      "previous_rank": 10,
+      "rank": 12,
       "reasons": [
         "strong health",
         "strong recent scoring",
         "starter projection remains a drag"
       ],
-      "score": 27.25,
+      "score": 26.75,
       "team": "lanbel",
       "team_id": "14",
       "weights_used": {
@@ -1641,9 +1608,9 @@
       },
       "data_status": "DERIVED",
       "manager": "jsoares7711",
-      "movement": 0,
-      "previous_rank": 14,
-      "rank": 14,
+      "movement": 2,
+      "previous_rank": 15,
+      "rank": 13,
       "reasons": [
         "strong health",
         "strong starter projection",
@@ -1664,8 +1631,41 @@
     },
     {
       "components": {
+        "all_play": 0.38666666666666666,
+        "depth": 21.54,
+        "health": 75.0,
+        "recent_scoring": 91.39999999999999,
+        "record": 0.3,
+        "season_scoring": 89.562,
+        "starter_projection": 77.33000000000001
+      },
+      "data_status": "DERIVED",
+      "manager": "Bsoares401",
+      "movement": -3,
+      "previous_rank": 11,
+      "rank": 14,
+      "reasons": [
+        "strong starter projection",
+        "strong recent scoring",
+        "health remains a drag"
+      ],
+      "score": 24.79,
+      "team": "Bsoares401",
+      "team_id": "10",
+      "weights_used": {
+        "all_play": 0.15,
+        "depth": 0.05,
+        "health": 0.05,
+        "recent_scoring": 0.2,
+        "record": 0.2,
+        "season_scoring": 0.2,
+        "starter_projection": 0.15
+      }
+    },
+    {
+      "components": {
         "all_play": 0.33,
-        "depth": 27.34,
+        "depth": 24.450000000000003,
         "health": 88.88888888888889,
         "recent_scoring": 77.67,
         "record": 0.2,
@@ -1674,15 +1674,15 @@
       },
       "data_status": "DERIVED",
       "manager": "TyTheGreatest",
-      "movement": 0,
-      "previous_rank": 15,
+      "movement": -1,
+      "previous_rank": 14,
       "rank": 15,
       "reasons": [
         "strong starter projection",
         "strong health",
         "record remains a drag"
       ],
-      "score": 21.96,
+      "score": 21.97,
       "team": "Catch These Hands \ud83d\udc4a\ud83c\udfff",
       "team_id": "5",
       "weights_used": {
@@ -1698,7 +1698,7 @@
     {
       "components": {
         "all_play": 0.26,
-        "depth": 26.12,
+        "depth": 39.18,
         "health": 100.0,
         "recent_scoring": 78.43,
         "record": 0.2,
@@ -1715,7 +1715,7 @@
         "strong starter projection",
         "record remains a drag"
       ],
-      "score": 18.3,
+      "score": 19.5,
       "team": "Clobberknockers",
       "team_id": "2",
       "weights_used": {
@@ -1734,10 +1734,10 @@
     "contract_context": [
       {
         "contract_summary": {
-          "expiring": 3,
-          "players": 24,
+          "expiring": 6,
+          "players": 28,
           "rookie_contracts": 2,
-          "salary": 118.0
+          "salary": 183.0
         },
         "contract_team_id": "TRAFFICCONES",
         "data_status": "ACTUAL",
@@ -1747,7 +1747,7 @@
       {
         "contract_summary": {
           "expiring": 1,
-          "players": 25,
+          "players": 28,
           "rookie_contracts": 6,
           "salary": 6.0
         },
@@ -1759,7 +1759,7 @@
       {
         "contract_summary": {
           "expiring": 0,
-          "players": 25,
+          "players": 26,
           "rookie_contracts": 1,
           "salary": 24.0
         },
@@ -1771,7 +1771,7 @@
       {
         "contract_summary": {
           "expiring": 2,
-          "players": 20,
+          "players": 22,
           "rookie_contracts": 3,
           "salary": 17.0
         },
@@ -1783,7 +1783,7 @@
       {
         "contract_summary": {
           "expiring": 1,
-          "players": 22,
+          "players": 23,
           "rookie_contracts": 5,
           "salary": 35.0
         },
@@ -1795,7 +1795,7 @@
       {
         "contract_summary": {
           "expiring": 4,
-          "players": 27,
+          "players": 25,
           "rookie_contracts": 3,
           "salary": 105.0
         },
@@ -1806,10 +1806,10 @@
       },
       {
         "contract_summary": {
-          "expiring": 3,
-          "players": 28,
-          "rookie_contracts": 3,
-          "salary": 135.0
+          "expiring": 1,
+          "players": 25,
+          "rookie_contracts": 5,
+          "salary": 12.0
         },
         "contract_team_id": "GRSUNIT",
         "data_status": "ACTUAL",
@@ -1819,7 +1819,7 @@
       {
         "contract_summary": {
           "expiring": 4,
-          "players": 24,
+          "players": 23,
           "rookie_contracts": 1,
           "salary": 78.0
         },
@@ -1831,7 +1831,7 @@
       {
         "contract_summary": {
           "expiring": 4,
-          "players": 25,
+          "players": 26,
           "rookie_contracts": 4,
           "salary": 69.0
         },
@@ -1842,10 +1842,10 @@
       },
       {
         "contract_summary": {
-          "expiring": 2,
-          "players": 21,
-          "rookie_contracts": 8,
-          "salary": 55.0
+          "expiring": 3,
+          "players": 22,
+          "rookie_contracts": 7,
+          "salary": 120.0
         },
         "contract_team_id": "THELUCKYSHERIFFS",
         "data_status": "ACTUAL",
@@ -1855,7 +1855,7 @@
       {
         "contract_summary": {
           "expiring": 4,
-          "players": 31,
+          "players": 28,
           "rookie_contracts": 5,
           "salary": 84.0
         },
@@ -1866,10 +1866,10 @@
       },
       {
         "contract_summary": {
-          "expiring": 5,
-          "players": 23,
-          "rookie_contracts": 5,
-          "salary": 61.0
+          "expiring": 4,
+          "players": 24,
+          "rookie_contracts": 4,
+          "salary": 59.0
         },
         "contract_team_id": "BUNCHAPUNTS21",
         "data_status": "ACTUAL",
@@ -1881,7 +1881,7 @@
           "expiring": 4,
           "players": 23,
           "rookie_contracts": 7,
-          "salary": 43.0
+          "salary": 38.0
         },
         "contract_team_id": "JDAMIANI07",
         "data_status": "ACTUAL",
@@ -1890,10 +1890,10 @@
       },
       {
         "contract_summary": {
-          "expiring": 4,
-          "players": 21,
+          "expiring": 3,
+          "players": 23,
           "rookie_contracts": 4,
-          "salary": 42.0
+          "salary": 37.0
         },
         "contract_team_id": "LANBEL",
         "data_status": "ACTUAL",
@@ -1903,9 +1903,9 @@
       {
         "contract_summary": {
           "expiring": 2,
-          "players": 20,
-          "rookie_contracts": 4,
-          "salary": 27.0
+          "players": 23,
+          "rookie_contracts": 5,
+          "salary": 32.0
         },
         "contract_team_id": "BALLSOHARDUNIVERSITY",
         "data_status": "ACTUAL",
@@ -1916,7 +1916,7 @@
         "contract_summary": {
           "expiring": 2,
           "players": 25,
-          "rookie_contracts": 2,
+          "rookie_contracts": 1,
           "salary": 72.0
         },
         "contract_team_id": "KILLANOMICS",
@@ -1926,10 +1926,5 @@
       }
     ],
     "note": "Weekly results remain primary; contract context is supplemental."
-  },
-  "transaction_refresh": {
-    "as_of": "2026-11-22T00:30:33.630266Z",
-    "through_week": 11,
-    "completed_trades": 21
   }
 }
