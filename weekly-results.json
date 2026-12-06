@@ -1,7 +1,7 @@
 {
   "meta": {
     "cycle": "results",
-    "generated_at": "2026-12-03T01:20:02+00:00",
+    "generated_at": "2026-12-06T01:22:22+00:00",
     "league_key": "dynasty",
     "league_name": "NFL Dynasty",
     "mode": "regular",
@@ -19,7 +19,6 @@
       "owner_id": "997607151751237632",
       "players": [
         "11533",
-        "12491",
         "12504",
         "13405",
         "4984",
@@ -32,6 +31,7 @@
         "8138",
         "8167",
         "9488",
+        "DET",
         "LAR",
         "LV"
       ],
@@ -87,13 +87,13 @@
         "13414",
         "1945",
         "3257",
-        "3286",
         "4881",
+        "4972",
         "4983",
         "4993",
         "5022",
-        "5854",
         "5870",
+        "8110",
         "8142",
         "9753",
         "HOU"
@@ -587,6 +587,7 @@
         "13276",
         "13298",
         "13311",
+        "1433",
         "2133",
         "5846",
         "5850",
@@ -768,6 +769,7 @@
         "13281",
         "13348",
         "13417",
+        "2505",
         "3451",
         "4034",
         "6794",
@@ -822,6 +824,7 @@
       "manager": "lanbel",
       "owner_id": "1218805622716239872",
       "players": [
+        "11435",
         "11560",
         "11834",
         "12487",
@@ -887,6 +890,7 @@
       "players": [
         "10219",
         "11577",
+        "11603",
         "11729",
         "11783",
         "12492",
@@ -951,7 +955,7 @@
         "11628",
         "11635",
         "11647",
-        "2505",
+        "3271",
         "3294",
         "4035",
         "7021",
@@ -960,6 +964,7 @@
         "7569",
         "8146",
         "9501",
+        "9506",
         "MIN"
       ],
       "points_against": 1207.8,
@@ -1230,7 +1235,7 @@
     {
       "components": {
         "all_play": 0.8722222222222222,
-        "depth": 47.230000000000004,
+        "depth": 44.660000000000004,
         "health": 100.0,
         "recent_scoring": 133.1,
         "record": 0.8333333333333334,
@@ -1246,7 +1251,7 @@
         "strong record",
         "strong season scoring"
       ],
-      "score": 97.19,
+      "score": 96.93,
       "team": "Traffic Cones",
       "team_id": "1",
       "weights_used": {
@@ -1358,8 +1363,8 @@
     {
       "components": {
         "all_play": 0.6222222222222222,
-        "depth": 45.35999999999999,
-        "health": 100.0,
+        "depth": 52.49999999999999,
+        "health": 88.88888888888889,
         "recent_scoring": 120.17000000000002,
         "record": 0.5833333333333334,
         "season_scoring": 113.14833333333333,
@@ -1371,10 +1376,10 @@
       "previous_rank": 5,
       "rank": 5,
       "reasons": [
-        "strong health",
+        "strong depth",
         "strong recent scoring"
       ],
-      "score": 66.21,
+      "score": 64.43,
       "team": "Jerry\u2019s World",
       "team_id": "13",
       "weights_used": {
@@ -1422,39 +1427,6 @@
     },
     {
       "components": {
-        "all_play": 0.45,
-        "depth": 26.66,
-        "health": 100.0,
-        "recent_scoring": 104.815,
-        "record": 0.5,
-        "season_scoring": 96.23333333333333,
-        "starter_projection": 102.28999999999999
-      },
-      "data_status": "DERIVED",
-      "manager": "killanomic5",
-      "movement": 0,
-      "previous_rank": 7,
-      "rank": 7,
-      "reasons": [
-        "strong health",
-        "strong recent scoring",
-        "all play remains a drag"
-      ],
-      "score": 44.49,
-      "team": "Killanomics Empire",
-      "team_id": "16",
-      "weights_used": {
-        "all_play": 0.15,
-        "depth": 0.05,
-        "health": 0.05,
-        "recent_scoring": 0.2,
-        "record": 0.2,
-        "season_scoring": 0.2,
-        "starter_projection": 0.15
-      }
-    },
-    {
-      "components": {
         "all_play": 0.5055555555555555,
         "depth": 41.089999999999996,
         "health": 88.88888888888889,
@@ -1465,15 +1437,15 @@
       },
       "data_status": "DERIVED",
       "manager": "Bolle425",
-      "movement": 0,
+      "movement": 1,
       "previous_rank": 8,
-      "rank": 8,
+      "rank": 7,
       "reasons": [
         "strong record",
         "strong depth",
-        "health remains a drag"
+        "season scoring remains a drag"
       ],
-      "score": 43.96,
+      "score": 46.46,
       "team": "OneMike",
       "team_id": "4",
       "weights_used": {
@@ -1498,9 +1470,9 @@
       },
       "data_status": "DERIVED",
       "manager": "GRsUnit",
-      "movement": 0,
+      "movement": 1,
       "previous_rank": 9,
-      "rank": 9,
+      "rank": 8,
       "reasons": [
         "strong health",
         "strong depth",
@@ -1509,6 +1481,39 @@
       "score": 43.69,
       "team": "GRsUnit",
       "team_id": "7",
+      "weights_used": {
+        "all_play": 0.15,
+        "depth": 0.05,
+        "health": 0.05,
+        "recent_scoring": 0.2,
+        "record": 0.2,
+        "season_scoring": 0.2,
+        "starter_projection": 0.15
+      }
+    },
+    {
+      "components": {
+        "all_play": 0.45,
+        "depth": 27.98,
+        "health": 100.0,
+        "recent_scoring": 104.815,
+        "record": 0.5,
+        "season_scoring": 96.23333333333333,
+        "starter_projection": 95.15
+      },
+      "data_status": "DERIVED",
+      "manager": "killanomic5",
+      "movement": -2,
+      "previous_rank": 7,
+      "rank": 9,
+      "reasons": [
+        "strong health",
+        "strong recent scoring",
+        "all play remains a drag"
+      ],
+      "score": 42.81,
+      "team": "Killanomics Empire",
+      "team_id": "16",
       "weights_used": {
         "all_play": 0.15,
         "depth": 0.05,
@@ -1556,7 +1561,7 @@
       "components": {
         "all_play": 0.4166666666666667,
         "depth": 26.16,
-        "health": 100.0,
+        "health": 88.88888888888889,
         "recent_scoring": 92.30000000000001,
         "record": 0.3333333333333333,
         "season_scoring": 91.58,
@@ -1572,7 +1577,7 @@
         "strong recent scoring",
         "record remains a drag"
       ],
-      "score": 28.8,
+      "score": 26.3,
       "team": "lanbel",
       "team_id": "14",
       "weights_used": {
@@ -1588,7 +1593,7 @@
     {
       "components": {
         "all_play": 0.3333333333333333,
-        "depth": 35.08,
+        "depth": 41.0,
         "health": 88.88888888888889,
         "recent_scoring": 85.47999999999999,
         "record": 0.3333333333333333,
@@ -1602,10 +1607,10 @@
       "rank": 12,
       "reasons": [
         "strong depth",
-        "strong starter projection",
-        "health remains a drag"
+        "strong health",
+        "season scoring remains a drag"
       ],
-      "score": 21.45,
+      "score": 24.55,
       "team": "BallSoHardUniversity",
       "team_id": "15",
       "weights_used": {
@@ -1634,11 +1639,11 @@
       "previous_rank": 14,
       "rank": 13,
       "reasons": [
+        "strong health",
         "strong season scoring",
-        "strong all play",
         "depth remains a drag"
       ],
-      "score": 14.52,
+      "score": 17.02,
       "team": "alesclub",
       "team_id": "3",
       "weights_used": {
@@ -1654,7 +1659,7 @@
     {
       "components": {
         "all_play": 0.3388888888888889,
-        "depth": 15.95,
+        "depth": 22.63,
         "health": 100.0,
         "recent_scoring": 66.83999999999999,
         "record": 0.25,
@@ -1671,7 +1676,7 @@
         "strong starter projection",
         "record remains a drag"
       ],
-      "score": 13.96,
+      "score": 14.63,
       "team": "Bsoares401",
       "team_id": "10",
       "weights_used": {
@@ -1688,7 +1693,7 @@
       "components": {
         "all_play": 0.3138888888888889,
         "depth": 33.459999999999994,
-        "health": 100.0,
+        "health": 87.5,
         "recent_scoring": 71.545,
         "record": 0.25,
         "season_scoring": 86.64999999999999,
@@ -1700,11 +1705,11 @@
       "previous_rank": 13,
       "rank": 15,
       "reasons": [
-        "strong health",
         "strong depth",
+        "strong health",
         "record remains a drag"
       ],
-      "score": 12.8,
+      "score": 9.99,
       "team": "Catch These Hands \ud83d\udc4a\ud83c\udfff",
       "team_id": "5",
       "weights_used": {
@@ -1720,8 +1725,8 @@
     {
       "components": {
         "all_play": 0.25555555555555554,
-        "depth": 12.129999999999999,
-        "health": 100.0,
+        "depth": 23.64,
+        "health": 77.77777777777777,
         "recent_scoring": 73.745,
         "record": 0.25,
         "season_scoring": 79.585,
@@ -1733,11 +1738,11 @@
       "previous_rank": 16,
       "rank": 16,
       "reasons": [
-        "strong health",
+        "strong depth",
         "strong starter projection",
         "record remains a drag"
       ],
-      "score": 9.52,
+      "score": 5.67,
       "team": "Clobberknockers",
       "team_id": "2",
       "weights_used": {
