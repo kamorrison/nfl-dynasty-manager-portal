@@ -1,7 +1,7 @@
 {
   "meta": {
     "cycle": "results",
-    "generated_at": "2026-12-09T02:03:26+00:00",
+    "generated_at": "2026-12-12T01:25:23+00:00",
     "league_key": "dynasty",
     "league_name": "NFL Dynasty",
     "mode": "regular",
@@ -19,8 +19,9 @@
       "owner_id": "997607151751237632",
       "players": [
         "11533",
-        "12504",
         "13405",
+        "13421",
+        "4177",
         "4984",
         "5119",
         "5967",
@@ -31,7 +32,6 @@
         "8138",
         "8167",
         "9488",
-        "DET",
         "LAR",
         "LV"
       ],
@@ -145,14 +145,14 @@
       "players": [
         "11557",
         "11564",
-        "11581",
         "11618",
         "11638",
+        "11643",
         "11792",
         "12469",
-        "12969",
+        "12491",
         "13394",
-        "7561",
+        "6918",
         "7567",
         "8126",
         "8134",
@@ -208,6 +208,7 @@
       "players": [
         "11565",
         "11631",
+        "12520",
         "12524",
         "12527",
         "12545",
@@ -220,7 +221,6 @@
         "5995",
         "6528",
         "6786",
-        "7002",
         "8150",
         "8151",
         "CAR",
@@ -330,7 +330,7 @@
     },
     {
       "eliminated_week": null,
-      "faab_remaining": 14,
+      "faab_remaining": 11,
       "manager": "DannyBoy413",
       "owner_id": "997877333677694976",
       "players": [
@@ -341,16 +341,16 @@
         "13269",
         "13293",
         "13337",
+        "13670",
         "3163",
         "4199",
         "5045",
         "5872",
         "6904",
         "7594",
-        "7600",
         "8112",
         "9486",
-        "CIN",
+        "BAL",
         "DEN"
       ],
       "points_against": 1142.82,
@@ -388,7 +388,7 @@
       ],
       "team": "Do Your Job",
       "team_id": "6",
-      "waiver_budget_used": 86,
+      "waiver_budget_used": 89,
       "week_points": 101.42
     },
     {
@@ -397,8 +397,8 @@
       "manager": "GRsUnit",
       "owner_id": "998760135847817216",
       "players": [
-        "11575",
         "11646",
+        "12472",
         "12483",
         "12495",
         "12508",
@@ -456,12 +456,11 @@
     },
     {
       "eliminated_week": null,
-      "faab_remaining": 25,
+      "faab_remaining": 22,
       "manager": "kmillzbos617",
       "owner_id": "997625144065490944",
       "players": [
         "10222",
-        "11539",
         "11624",
         "12185",
         "13268",
@@ -476,6 +475,7 @@
         "6813",
         "8155",
         "9756",
+        "KC",
         "SEA"
       ],
       "points_against": 1184.16,
@@ -513,15 +513,16 @@
       ],
       "team": "Unstoppable\ud83d\ude08",
       "team_id": "8",
-      "waiver_budget_used": 75,
+      "waiver_budget_used": 78,
       "week_points": 84.7
     },
     {
       "eliminated_week": null,
-      "faab_remaining": 53,
+      "faab_remaining": 28,
       "manager": "barron344512",
       "owner_id": "1003908152556900352",
       "players": [
+        "11579",
         "11586",
         "12519",
         "13301",
@@ -530,7 +531,6 @@
         "4037",
         "4137",
         "4217",
-        "4663",
         "4866",
         "5844",
         "5947",
@@ -577,7 +577,7 @@
       ],
       "team": "Smash N\u2019 Dash",
       "team_id": "9",
-      "waiver_budget_used": 47,
+      "waiver_budget_used": 72,
       "week_points": 123.34
     },
     {
@@ -662,7 +662,6 @@
         "5189",
         "6801",
         "7547",
-        "8119",
         "8132",
         "9221",
         "9229",
@@ -714,6 +713,7 @@
       "manager": "Momoney1288",
       "owner_id": "1128396360727789568",
       "players": [
+        "11199",
         "11620",
         "12484",
         "13150",
@@ -722,7 +722,6 @@
         "4039",
         "4943",
         "5892",
-        "6039",
         "6803",
         "6865",
         "7611",
@@ -789,9 +788,9 @@
         "4034",
         "6794",
         "6804",
-        "8172",
         "8205",
         "9480",
+        "9482",
         "9509",
         "9758",
         "SF"
@@ -847,7 +846,6 @@
         "12540",
         "13305",
         "13320",
-        "13322",
         "13345",
         "13353",
         "2020",
@@ -968,6 +966,7 @@
       "manager": "killanomic5",
       "owner_id": "997542764755644416",
       "players": [
+        "11562",
         "11583",
         "11604",
         "11628",
@@ -976,6 +975,7 @@
         "3271",
         "3294",
         "4035",
+        "5012",
         "7021",
         "7042",
         "7543",
@@ -1253,12 +1253,12 @@
     {
       "components": {
         "all_play": 0.8564102564102564,
-        "depth": 25.35,
+        "depth": 27.91,
         "health": 100.0,
         "recent_scoring": 127.15499999999999,
         "record": 0.7692307692307693,
         "season_scoring": 128.63692307692307,
-        "starter_projection": 132.7
+        "starter_projection": 125.97
       },
       "data_status": "DERIVED",
       "manager": "tbach24",
@@ -1269,7 +1269,7 @@
         "strong record",
         "strong season scoring"
       ],
-      "score": 93.18,
+      "score": 93.47,
       "team": "Traffic Cones",
       "team_id": "1",
       "weights_used": {
@@ -1284,8 +1284,40 @@
     },
     {
       "components": {
+        "all_play": 0.782051282051282,
+        "depth": 29.6,
+        "health": 100.0,
+        "recent_scoring": 130.23000000000002,
+        "record": 0.6923076923076923,
+        "season_scoring": 120.76,
+        "starter_projection": 123.0
+      },
+      "data_status": "DERIVED",
+      "manager": "pdoakland",
+      "movement": 0,
+      "previous_rank": 2,
+      "rank": 2,
+      "reasons": [
+        "strong health",
+        "strong starter projection"
+      ],
+      "score": 85.94,
+      "team": "Las Vegas \u201cPray\u201dders",
+      "team_id": "11",
+      "weights_used": {
+        "all_play": 0.15,
+        "depth": 0.05,
+        "health": 0.05,
+        "recent_scoring": 0.2,
+        "record": 0.2,
+        "season_scoring": 0.2,
+        "starter_projection": 0.15
+      }
+    },
+    {
+      "components": {
         "all_play": 0.6307692307692307,
-        "depth": 26.759999999999998,
+        "depth": 16.89,
         "health": 100.0,
         "recent_scoring": 142.32999999999998,
         "record": 0.7692307692307693,
@@ -1294,14 +1326,15 @@
       },
       "data_status": "DERIVED",
       "manager": "DannyBoy413",
-      "movement": 1,
+      "movement": 0,
       "previous_rank": 3,
-      "rank": 2,
+      "rank": 3,
       "reasons": [
         "strong record",
-        "strong recent scoring"
+        "strong recent scoring",
+        "depth remains a drag"
       ],
-      "score": 84.01,
+      "score": 84.33,
       "team": "Do Your Job",
       "team_id": "6",
       "weights_used": {
@@ -1316,27 +1349,26 @@
     },
     {
       "components": {
-        "all_play": 0.782051282051282,
-        "depth": 29.6,
-        "health": 88.88888888888889,
-        "recent_scoring": 130.23000000000002,
+        "all_play": 0.6615384615384615,
+        "depth": 47.61,
+        "health": 100.0,
+        "recent_scoring": 117.38500000000002,
         "record": 0.6923076923076923,
-        "season_scoring": 120.76,
-        "starter_projection": 123.0
+        "season_scoring": 109.2476923076923,
+        "starter_projection": 109.67
       },
       "data_status": "DERIVED",
-      "manager": "pdoakland",
-      "movement": -1,
-      "previous_rank": 2,
-      "rank": 3,
+      "manager": "barron344512",
+      "movement": 0,
+      "previous_rank": 4,
+      "rank": 4,
       "reasons": [
-        "strong all play",
-        "strong record",
-        "health remains a drag"
+        "strong depth",
+        "strong health"
       ],
-      "score": 79.41,
-      "team": "Las Vegas \u201cPray\u201dders",
-      "team_id": "11",
+      "score": 73.56,
+      "team": "Smash N\u2019 Dash",
+      "team_id": "9",
       "weights_used": {
         "all_play": 0.15,
         "depth": 0.05,
@@ -1355,18 +1387,18 @@
         "recent_scoring": 115.315,
         "record": 0.6153846153846154,
         "season_scoring": 115.49538461538462,
-        "starter_projection": 120.57000000000001
+        "starter_projection": 116.61000000000001
       },
       "data_status": "DERIVED",
       "manager": "jdamiani07",
-      "movement": 1,
+      "movement": 0,
       "previous_rank": 5,
-      "rank": 4,
+      "rank": 5,
       "reasons": [
         "strong health",
         "strong starter projection"
       ],
-      "score": 72.44,
+      "score": 73.01,
       "team": "Jerry\u2019s World",
       "team_id": "13",
       "weights_used": {
@@ -1381,40 +1413,8 @@
     },
     {
       "components": {
-        "all_play": 0.6615384615384615,
-        "depth": 50.71000000000001,
-        "health": 100.0,
-        "recent_scoring": 117.38500000000002,
-        "record": 0.6923076923076923,
-        "season_scoring": 109.2476923076923,
-        "starter_projection": 109.67
-      },
-      "data_status": "DERIVED",
-      "manager": "barron344512",
-      "movement": -1,
-      "previous_rank": 4,
-      "rank": 5,
-      "reasons": [
-        "strong depth",
-        "strong health"
-      ],
-      "score": 72.44,
-      "team": "Smash N\u2019 Dash",
-      "team_id": "9",
-      "weights_used": {
-        "all_play": 0.15,
-        "depth": 0.05,
-        "health": 0.05,
-        "recent_scoring": 0.2,
-        "record": 0.2,
-        "season_scoring": 0.2,
-        "starter_projection": 0.15
-      }
-    },
-    {
-      "components": {
         "all_play": 0.48205128205128206,
-        "depth": 33.459999999999994,
+        "depth": 30.65,
         "health": 100.0,
         "recent_scoring": 89.875,
         "record": 0.6923076923076923,
@@ -1431,7 +1431,7 @@
         "strong record",
         "recent scoring remains a drag"
       ],
-      "score": 47.49,
+      "score": 47.82,
       "team": "OneMike",
       "team_id": "4",
       "weights_used": {
@@ -1447,7 +1447,7 @@
     {
       "components": {
         "all_play": 0.5282051282051282,
-        "depth": 23.12,
+        "depth": 22.45,
         "health": 100.0,
         "recent_scoring": 98.715,
         "record": 0.5384615384615384,
@@ -1464,7 +1464,7 @@
         "strong record",
         "starter projection remains a drag"
       ],
-      "score": 46.43,
+      "score": 46.83,
       "team": "GRsUnit",
       "team_id": "7",
       "weights_used": {
@@ -1480,12 +1480,12 @@
     {
       "components": {
         "all_play": 0.4461538461538462,
-        "depth": 20.08,
+        "depth": 27.45,
         "health": 100.0,
         "recent_scoring": 100.585,
         "record": 0.5384615384615384,
         "season_scoring": 99.46000000000001,
-        "starter_projection": 88.12
+        "starter_projection": 80.95
       },
       "data_status": "DERIVED",
       "manager": "kmillzbos617",
@@ -1497,7 +1497,7 @@
         "strong record",
         "starter projection remains a drag"
       ],
-      "score": 44.76,
+      "score": 44.26,
       "team": "Unstoppable\ud83d\ude08",
       "team_id": "8",
       "weights_used": {
@@ -1512,9 +1512,42 @@
     },
     {
       "components": {
-        "all_play": 0.517948717948718,
-        "depth": 47.84,
+        "all_play": 0.4205128205128205,
+        "depth": 27.169999999999998,
         "health": 100.0,
+        "recent_scoring": 95.77,
+        "record": 0.5384615384615384,
+        "season_scoring": 93.74,
+        "starter_projection": 85.58
+      },
+      "data_status": "DERIVED",
+      "manager": "killanomic5",
+      "movement": 0,
+      "previous_rank": 9,
+      "rank": 9,
+      "reasons": [
+        "strong health",
+        "strong record",
+        "all play remains a drag"
+      ],
+      "score": 41.17,
+      "team": "Killanomics Empire",
+      "team_id": "16",
+      "weights_used": {
+        "all_play": 0.15,
+        "depth": 0.05,
+        "health": 0.05,
+        "recent_scoring": 0.2,
+        "record": 0.2,
+        "season_scoring": 0.2,
+        "starter_projection": 0.15
+      }
+    },
+    {
+      "components": {
+        "all_play": 0.517948717948718,
+        "depth": 44.36,
+        "health": 88.88888888888889,
         "recent_scoring": 101.005,
         "record": 0.38461538461538464,
         "season_scoring": 98.36,
@@ -1522,15 +1555,15 @@
       },
       "data_status": "DERIVED",
       "manager": "Momoney1288",
-      "movement": 1,
+      "movement": 0,
       "previous_rank": 10,
-      "rank": 9,
+      "rank": 10,
       "reasons": [
-        "strong health",
         "strong depth",
-        "record remains a drag"
+        "strong all play",
+        "health remains a drag"
       ],
-      "score": 43.91,
+      "score": 39.44,
       "team": "Momoney1288",
       "team_id": "12",
       "weights_used": {
@@ -1551,54 +1584,21 @@
         "recent_scoring": 95.35,
         "record": 0.38461538461538464,
         "season_scoring": 91.72461538461539,
-        "starter_projection": 87.80999999999999
+        "starter_projection": 82.16
       },
       "data_status": "DERIVED",
       "manager": "lanbel",
-      "movement": 1,
+      "movement": 0,
       "previous_rank": 11,
-      "rank": 10,
+      "rank": 11,
       "reasons": [
         "strong health",
         "strong depth",
-        "season scoring remains a drag"
+        "starter projection remains a drag"
       ],
-      "score": 34.49,
+      "score": 33.62,
       "team": "lanbel",
       "team_id": "14",
-      "weights_used": {
-        "all_play": 0.15,
-        "depth": 0.05,
-        "health": 0.05,
-        "recent_scoring": 0.2,
-        "record": 0.2,
-        "season_scoring": 0.2,
-        "starter_projection": 0.15
-      }
-    },
-    {
-      "components": {
-        "all_play": 0.4205128205128205,
-        "depth": 14.8,
-        "health": 88.88888888888889,
-        "recent_scoring": 95.77,
-        "record": 0.5384615384615384,
-        "season_scoring": 93.74,
-        "starter_projection": 85.58
-      },
-      "data_status": "DERIVED",
-      "manager": "killanomic5",
-      "movement": -2,
-      "previous_rank": 9,
-      "rank": 11,
-      "reasons": [
-        "strong record",
-        "strong recent scoring",
-        "health remains a drag"
-      ],
-      "score": 34.39,
-      "team": "Killanomics Empire",
-      "team_id": "16",
       "weights_used": {
         "all_play": 0.15,
         "depth": 0.05,
@@ -1629,42 +1629,9 @@
         "strong depth",
         "all play remains a drag"
       ],
-      "score": 30.56,
+      "score": 31.34,
       "team": "BallSoHardUniversity",
       "team_id": "15",
-      "weights_used": {
-        "all_play": 0.15,
-        "depth": 0.05,
-        "health": 0.05,
-        "recent_scoring": 0.2,
-        "record": 0.2,
-        "season_scoring": 0.2,
-        "starter_projection": 0.15
-      }
-    },
-    {
-      "components": {
-        "all_play": 0.358974358974359,
-        "depth": 15.97,
-        "health": 100.0,
-        "recent_scoring": 76.225,
-        "record": 0.23076923076923078,
-        "season_scoring": 86.51076923076924,
-        "starter_projection": 90.22999999999999
-      },
-      "data_status": "DERIVED",
-      "manager": "Bsoares401",
-      "movement": 1,
-      "previous_rank": 14,
-      "rank": 13,
-      "reasons": [
-        "strong health",
-        "strong starter projection",
-        "record remains a drag"
-      ],
-      "score": 19.35,
-      "team": "Bsoares401",
-      "team_id": "10",
       "weights_used": {
         "all_play": 0.15,
         "depth": 0.05,
@@ -1687,15 +1654,15 @@
       },
       "data_status": "DERIVED",
       "manager": "TyTheGreatest",
-      "movement": 1,
+      "movement": 2,
       "previous_rank": 15,
-      "rank": 14,
+      "rank": 13,
       "reasons": [
         "strong health",
         "strong starter projection",
         "record remains a drag"
       ],
-      "score": 15.41,
+      "score": 15.72,
       "team": "Catch These Hands \ud83d\udc4a\ud83c\udfff",
       "team_id": "5",
       "weights_used": {
@@ -1710,8 +1677,41 @@
     },
     {
       "components": {
+        "all_play": 0.358974358974359,
+        "depth": 15.97,
+        "health": 88.88888888888889,
+        "recent_scoring": 76.225,
+        "record": 0.23076923076923078,
+        "season_scoring": 86.51076923076924,
+        "starter_projection": 90.22999999999999
+      },
+      "data_status": "DERIVED",
+      "manager": "Bsoares401",
+      "movement": 0,
+      "previous_rank": 14,
+      "rank": 14,
+      "reasons": [
+        "strong starter projection",
+        "strong depth",
+        "record remains a drag"
+      ],
+      "score": 14.82,
+      "team": "Bsoares401",
+      "team_id": "10",
+      "weights_used": {
+        "all_play": 0.15,
+        "depth": 0.05,
+        "health": 0.05,
+        "recent_scoring": 0.2,
+        "record": 0.2,
+        "season_scoring": 0.2,
+        "starter_projection": 0.15
+      }
+    },
+    {
+      "components": {
         "all_play": 0.3487179487179487,
-        "depth": 2.49,
+        "depth": 10.95,
         "health": 88.88888888888889,
         "recent_scoring": 69.95,
         "record": 0.3076923076923077,
@@ -1728,7 +1728,7 @@
         "strong all play",
         "recent scoring remains a drag"
       ],
-      "score": 10.93,
+      "score": 11.78,
       "team": "alesclub",
       "team_id": "3",
       "weights_used": {
@@ -1757,11 +1757,11 @@
       "previous_rank": 16,
       "rank": 16,
       "reasons": [
-        "strong depth",
         "strong recent scoring",
+        "strong record",
         "record remains a drag"
       ],
-      "score": 1.46,
+      "score": 1.16,
       "team": "Clobberknockers",
       "team_id": "2",
       "weights_used": {
